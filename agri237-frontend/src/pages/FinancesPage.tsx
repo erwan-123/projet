@@ -169,4 +169,4 @@ export function FinancesPage() {
       </div>}
     </section>
   );
-}
+}js
